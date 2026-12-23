@@ -1,0 +1,1 @@
+# Kichik-loyham-ozim-uchun
